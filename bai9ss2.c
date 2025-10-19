@@ -1,5 +1,7 @@
 #include <stdio.h>
+#include <math.h>
 int main () {
+	
 	// tao 3 so nguyen
 	int a = 3;
 	int b = 6 ;
